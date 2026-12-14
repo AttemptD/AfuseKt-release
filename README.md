@@ -24,15 +24,17 @@ afusekt现已推出 IOS TVOS MACOS 苹果端可在商店下载 WIN 版本也可�
 <a href="https://github.com/AttemptD/AfuseKtV-release">tv版本</a> .<br>
 
 <div >
-  <img src="https://github.com/user-attachments/assets/609b4850-ae43-459a-abf6-27ebb90322a7" width=30%/>
-  <img src="https://github.com/user-attachments/assets/3a715418-d39d-4f13-a11e-ee3e9cb09c4b" width=30%/>
-  <img src="https://github.com/user-attachments/assets/6dc4c5e5-6bc5-4af1-bb82-b38d7ce6d202" width=30%/>
+ <img width=30% alt="Screenshot_2026-12-13-21-17-13-23_2605682eccd431" src="https://github.com/user-attachments/assets/5655ea4d-eb97-44cc-a210-e4b7e555da4c"/>
+<img width=30% alt="Screenshot_2026-12-13-21-17-19-07_2605682eccd431" src="https://github.com/user-attachments/assets/10b82682-1286-4798-81c9-50d86090d324" />
+ <img width=30% alt="Screenshot_2026-12-13-21-17-52-94_2605682eccd431" src="https://github.com/user-attachments/assets/a26d7988-9467-4a70-a4a1-acfdc4e85e5b"/>
+
+ 
 </div>
 
 <div >
-  <img src="https://github.com/user-attachments/assets/71e065c3-7636-4854-987a-ffd4a4c39b89" width=30%/>
-  <img src="https://github.com/user-attachments/assets/449cf5e1-463c-4fc5-99a0-52716db07272" width=30%/>
-  <img src="https://github.com/user-attachments/assets/972973a1-7b0f-4fd6-bb9c-bf154104aee6" width=30%/>
+<img width=30% alt="Screenshot_2026-12-13-21-18-17-83_2605682eccd431" src="https://github.com/user-attachments/assets/f6c99c3f-e33b-43dd-8d3d-f8d06c2a8652" />
+<img width=30% alt="Screenshot_2026-12-13-21-17-48-44_2605682eccd431" src="https://github.com/user-attachments/assets/0ef76581-b1f7-4ee1-9ee2-0154bbff4135" />
+<img width=30% alt="Screenshot_2026-12-13-21-18-22-60_2605682eccd431" src="https://github.com/user-attachments/assets/5f9be48d-3007-4595-98d7-26c123b1e5ab" />
 </div>
 
 <div >
